@@ -1,0 +1,65 @@
+nohup: ignoring input
+Loaded 3760437 rows, 80 features, grouping=timestamp_5min_x_row_block_5000
+[p0 seed=0] thr=0.5 test_err=5 unseen=0 cal=platt_logit (153.8s)
+[loao_DDoS seed=0] thr=0.6 test_err=1084025 unseen=1084023 cal=platt_logit (1408.3s)
+[loao_Hulk seed=0] thr=0.3 test_err=9635 unseen=1803160 cal=raw (1261.8s)
+[loao_GoldenEye seed=0] thr=0.3 test_err=21890 unseen=22560 cal=isotonic (448.5s)
+[loao_SlowRate seed=0] thr=0.7 test_err=8495 unseen=8490 cal=isotonic (440.3s)
+[day seed=0] thr=0.3 test_err=1757 unseen=1084023 cal=platt_logit (1057.5s)
+[p0 seed=1] thr=0.3 test_err=8 unseen=0 cal=isotonic (143.0s)
+[loao_DDoS seed=1] thr=0.3 test_err=1736 unseen=1084023 cal=isotonic (908.1s)
+[loao_Hulk seed=1] thr=0.3 test_err=7536 unseen=1803160 cal=platt_logit (1248.4s)
+[loao_GoldenEye seed=1] thr=0.5 test_err=22283 unseen=22560 cal=isotonic (456.4s)
+[loao_SlowRate seed=1] thr=0.6 test_err=8491 unseen=8490 cal=platt_logit (439.6s)
+[day seed=1] thr=0.6 test_err=4739 unseen=1084023 cal=isotonic (1080.6s)
+[p0 seed=2] thr=0.3 test_err=12 unseen=0 cal=isotonic (201.4s)
+[loao_DDoS seed=2] thr=0.3 test_err=1733 unseen=1084023 cal=isotonic (932.3s)
+[loao_Hulk seed=2] thr=0.3 test_err=10114 unseen=1803160 cal=platt_logit (1329.3s)
+[loao_GoldenEye seed=2] thr=0.4 test_err=21445 unseen=22560 cal=isotonic (435.1s)
+[loao_SlowRate seed=2] thr=0.4 test_err=8493 unseen=8490 cal=isotonic (446.5s)
+[day seed=2] thr=0.5 test_err=2272 unseen=1084023 cal=platt_logit (1083.8s)
+[p0 seed=3] thr=0.3 test_err=6 unseen=0 cal=isotonic (71.9s)
+[loao_DDoS seed=3] thr=0.3 test_err=1741 unseen=1084023 cal=isotonic (898.4s)
+[loao_Hulk seed=3] thr=0.7 test_err=1803125 unseen=1803160 cal=isotonic (1985.2s)
+[loao_GoldenEye seed=3] thr=0.5 test_err=22271 unseen=22560 cal=platt_logit (451.5s)
+[loao_SlowRate seed=3] thr=0.7 test_err=8521 unseen=8490 cal=isotonic (430.4s)
+[day seed=3] thr=0.7 test_err=1084023 unseen=1084023 cal=isotonic (1514.5s)
+[p0 seed=4] thr=0.3 test_err=12 unseen=0 cal=isotonic (139.2s)
+[loao_DDoS seed=4] thr=0.4 test_err=1992 unseen=1084023 cal=platt_logit (849.7s)
+[loao_Hulk seed=4] thr=0.3 test_err=6777 unseen=1803160 cal=isotonic (1183.8s)
+[loao_GoldenEye seed=4] thr=0.1 test_err=4025 unseen=22560 cal=beta (447.9s)
+[loao_SlowRate seed=4] thr=0.5 test_err=8503 unseen=8490 cal=platt_logit (441.8s)
+[day seed=4] thr=0.3 test_err=1760 unseen=1084023 cal=isotonic (1014.4s)
+Wrote summaries for 30 runs to /home/sdn-lab/uq_cns2018/cw_balanced_subsample
+cns2018: 30 runs with test and validation scores
+  day seed=0 thr grid/exact=0.3/0.4322
+  day seed=1 thr grid/exact=0.6/0.6484
+  day seed=2 thr grid/exact=0.5/0.5332
+  day seed=3 thr grid/exact=0.7/0.4487
+  day seed=4 thr grid/exact=0.3/0.3621
+  loao_DDoS seed=0 thr grid/exact=0.6/0.6344
+  loao_DDoS seed=1 thr grid/exact=0.3/0.3305
+  loao_DDoS seed=2 thr grid/exact=0.3/0.3489
+  loao_DDoS seed=3 thr grid/exact=0.3/0.2375
+  loao_DDoS seed=4 thr grid/exact=0.4/0.5041
+  loao_GoldenEye seed=0 thr grid/exact=0.3/0.4017
+  loao_GoldenEye seed=1 thr grid/exact=0.5/0.5295
+  loao_GoldenEye seed=2 thr grid/exact=0.4/0.4812
+  loao_GoldenEye seed=3 thr grid/exact=0.5/0.5622
+  loao_GoldenEye seed=4 thr grid/exact=0.1/0.1679
+  loao_Hulk seed=0 thr grid/exact=0.3/0.3107
+  loao_Hulk seed=1 thr grid/exact=0.3/0.3781
+  loao_Hulk seed=2 thr grid/exact=0.3/0.4697
+  loao_Hulk seed=3 thr grid/exact=0.7/0.6807
+  loao_Hulk seed=4 thr grid/exact=0.3/0.2824
+  loao_SlowRate seed=0 thr grid/exact=0.7/0.7073
+  loao_SlowRate seed=1 thr grid/exact=0.6/0.6871
+  loao_SlowRate seed=2 thr grid/exact=0.4/0.4772
+  loao_SlowRate seed=3 thr grid/exact=0.7/0.6855
+  loao_SlowRate seed=4 thr grid/exact=0.5/0.7140
+  p0 seed=0 thr grid/exact=0.5/0.5440
+  p0 seed=1 thr grid/exact=0.3/0.3486
+  p0 seed=2 thr grid/exact=0.3/0.3197
+  p0 seed=3 thr grid/exact=0.3/0.3257
+  p0 seed=4 thr grid/exact=0.3/0.3415
+Wrote tests for 30 runs to /home/sdn-lab/posthoc_cns2018
