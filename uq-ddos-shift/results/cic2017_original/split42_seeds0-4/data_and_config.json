@@ -1,0 +1,190 @@
+{
+ "files": {
+  "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+   "rows_read": 225734,
+   "kept_rows": 225734
+  },
+  "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+   "rows_read": 127530,
+   "kept_rows": 127530
+  },
+  "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+   "rows_read": 189057,
+   "kept_rows": 189057
+  },
+  "Monday-WorkingHours.pcap_ISCX.csv": {
+   "rows_read": 529915,
+   "kept_rows": 529915
+  },
+  "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+   "rows_read": 287946,
+   "kept_rows": 287946
+  },
+  "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+   "rows_read": 168177,
+   "kept_rows": 168177
+  },
+  "Tuesday-WorkingHours.pcap_ISCX.csv": {
+   "rows_read": 432041,
+   "kept_rows": 432041
+  },
+  "Wednesday-workingHours.pcap_ISCX.csv": {
+   "rows_read": 687418,
+   "kept_rows": 687418
+  }
+ },
+ "input": "prepared",
+ "time_grouping": "row_block_5000",
+ "time_groups": {
+  "n": 571,
+  "max_size": 5000,
+  "median_size": 4999.0
+ },
+ "n_rows": 2647818,
+ "n_features": 70,
+ "dropped_constant": [
+  "Bwd PSH Flags",
+  "Bwd URG Flags",
+  "Fwd Avg Bytes/Bulk",
+  "Fwd Avg Packets/Bulk",
+  "Fwd Avg Bulk Rate",
+  "Bwd Avg Bytes/Bulk",
+  "Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate"
+ ],
+ "features": [
+  "Destination Port",
+  "Flow Duration",
+  "Total Fwd Packets",
+  "Total Backward Packets",
+  "Total Length of Fwd Packets",
+  "Total Length of Bwd Packets",
+  "Fwd Packet Length Max",
+  "Fwd Packet Length Min",
+  "Fwd Packet Length Mean",
+  "Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  "Bwd Packet Length Min",
+  "Bwd Packet Length Mean",
+  "Bwd Packet Length Std",
+  "Flow Bytes/s",
+  "Flow Packets/s",
+  "Flow IAT Mean",
+  "Flow IAT Std",
+  "Flow IAT Max",
+  "Flow IAT Min",
+  "Fwd IAT Total",
+  "Fwd IAT Mean",
+  "Fwd IAT Std",
+  "Fwd IAT Max",
+  "Fwd IAT Min",
+  "Bwd IAT Total",
+  "Bwd IAT Mean",
+  "Bwd IAT Std",
+  "Bwd IAT Max",
+  "Bwd IAT Min",
+  "Fwd PSH Flags",
+  "Fwd URG Flags",
+  "Fwd Header Length",
+  "Bwd Header Length",
+  "Fwd Packets/s",
+  "Bwd Packets/s",
+  "Min Packet Length",
+  "Max Packet Length",
+  "Packet Length Mean",
+  "Packet Length Std",
+  "Packet Length Variance",
+  "FIN Flag Count",
+  "SYN Flag Count",
+  "RST Flag Count",
+  "PSH Flag Count",
+  "ACK Flag Count",
+  "URG Flag Count",
+  "CWE Flag Count",
+  "ECE Flag Count",
+  "Down/Up Ratio",
+  "Average Packet Size",
+  "Avg Fwd Segment Size",
+  "Avg Bwd Segment Size",
+  "Fwd Header Length.1",
+  "Subflow Fwd Packets",
+  "Subflow Fwd Bytes",
+  "Subflow Bwd Packets",
+  "Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  "Init_Win_bytes_backward",
+  "act_data_pkt_fwd",
+  "min_seg_size_forward",
+  "Active Mean",
+  "Active Std",
+  "Active Max",
+  "Active Min",
+  "Idle Mean",
+  "Idle Std",
+  "Idle Max",
+  "Idle Min"
+ ],
+ "label_counts": {
+  "BENIGN": 2272361,
+  "DoS Hulk": 225849,
+  "DDoS": 128021,
+  "DoS GoldenEye": 10293,
+  "DoS slowloris": 5795,
+  "DoS Slowhttptest": 5499
+ },
+ "family_counts": {
+  "BENIGN": 2272361,
+  "Hulk": 225849,
+  "DDoS": 128021,
+  "SlowRate": 11294,
+  "GoldenEye": 10293
+ },
+ "run_config": {
+  "data_dir": null,
+  "dataset": "cic2017",
+  "prepared_csv": [
+   "/home/sdn-lab/cic2017_binary/binary_train.csv",
+   "/home/sdn-lab/cic2017_binary/binary_test.csv"
+  ],
+  "protocol": "all",
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "split_seed": 42,
+  "vary_split": false,
+  "class_weight": "balanced_subsample",
+  "n_estimators": 100,
+  "max_samples": 300000,
+  "block_rows": 5000,
+  "n_boot": 200,
+  "budgets": [
+   100,
+   500,
+   1000,
+   5000
+  ],
+  "save_scores": true,
+  "out": "/home/sdn-lab/uq_split42",
+  "summarize": null,
+  "rf": {
+   "n_estimators": 100,
+   "max_samples": 300000,
+   "max_leaf_nodes": 512,
+   "min_samples_leaf": 5,
+   "max_features": "sqrt",
+   "class_weight": "balanced_subsample",
+   "n_jobs": -1
+  }
+ },
+ "env": {
+  "python": "3.12.3",
+  "sklearn": "1.5.2",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39"
+ }
+}

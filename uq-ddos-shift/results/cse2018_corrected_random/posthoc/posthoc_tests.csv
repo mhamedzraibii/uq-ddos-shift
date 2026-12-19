@@ -1,0 +1,67 @@
+set,run,endpoint,n_runs,n_zero,n_positive,mean,sd,method,p_one_sided,p_holm_within_set
+cse2018_corrected_random,day,miss_auroc_diff_mutual_info,5,0,3,2.487571352882689e-06,2.900848102000387e-05,exact,0.40625,1.0
+cse2018_corrected_random,day,ood_auroc_diff_mutual_info,5,0,5,1.4944484181644845e-05,2.0320297671847548e-05,exact,0.03125,1.0
+cse2018_corrected_random,day,top500_diff_mutual_info,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,day,top1000_diff_mutual_info,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,day,miss_auroc_diff_variance,5,0,3,3.048316313081223e-06,2.6890957054045574e-05,exact,0.40625,1.0
+cse2018_corrected_random,day,ood_auroc_diff_variance,5,0,5,1.4816971957976043e-05,2.0003401894600374e-05,exact,0.03125,1.0
+cse2018_corrected_random,day,top500_diff_variance,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,day,top1000_diff_variance,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,day,miss_auroc_diff_disagreement,5,0,3,-4.802665448844223e-06,6.230507236178603e-05,exact,0.40625,1.0
+cse2018_corrected_random,day,ood_auroc_diff_disagreement,5,0,0,-6.642807867662803e-06,7.966997254908469e-06,exact,1.0,1.0
+cse2018_corrected_random,day,top500_diff_disagreement,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,day,top1000_diff_disagreement,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_DDoS,miss_auroc_diff_mutual_info,5,0,5,9.58063234838047e-05,4.8571105774440096e-05,exact,0.03125,1.0
+cse2018_corrected_random,loao_DDoS,ood_auroc_diff_mutual_info,5,0,5,9.342301848103141e-06,8.340501896245645e-06,exact,0.03125,1.0
+cse2018_corrected_random,loao_DDoS,top500_diff_mutual_info,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_DDoS,top1000_diff_mutual_info,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_DDoS,miss_auroc_diff_variance,5,0,5,8.533255074056889e-05,4.2785589614055846e-05,exact,0.03125,1.0
+cse2018_corrected_random,loao_DDoS,ood_auroc_diff_variance,5,0,5,8.8835973576451e-06,7.583101226762161e-06,exact,0.03125,1.0
+cse2018_corrected_random,loao_DDoS,top500_diff_variance,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_DDoS,top1000_diff_variance,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_DDoS,miss_auroc_diff_disagreement,5,0,3,1.6115361094248825e-06,3.9046026871550915e-05,exact,0.5,1.0
+cse2018_corrected_random,loao_DDoS,ood_auroc_diff_disagreement,5,0,0,-1.300270361572764e-05,2.7102395463125967e-05,exact,1.0,1.0
+cse2018_corrected_random,loao_DDoS,top500_diff_disagreement,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_DDoS,top1000_diff_disagreement,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_GoldenEye,miss_auroc_diff_mutual_info,5,0,4,1.386861323569022e-05,2.5103446559467278e-05,exact,0.21875,1.0
+cse2018_corrected_random,loao_GoldenEye,ood_auroc_diff_mutual_info,5,0,5,5.0127011365108666e-05,4.715571950904156e-05,exact,0.03125,1.0
+cse2018_corrected_random,loao_GoldenEye,top500_diff_mutual_info,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_GoldenEye,top1000_diff_mutual_info,5,2,3,7.6,11.326958991715296,normal approx. (zeros present),0.05440471502027284,1.0
+cse2018_corrected_random,loao_GoldenEye,miss_auroc_diff_variance,5,0,4,7.133474725184996e-06,2.335537863428738e-05,exact,0.21875,1.0
+cse2018_corrected_random,loao_GoldenEye,ood_auroc_diff_variance,5,0,5,3.695397640797182e-05,3.499907260504515e-05,exact,0.03125,1.0
+cse2018_corrected_random,loao_GoldenEye,top500_diff_variance,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_GoldenEye,top1000_diff_variance,5,2,3,3.4,5.504543577809154,normal approx. (zeros present),0.05440471502027284,1.0
+cse2018_corrected_random,loao_GoldenEye,miss_auroc_diff_disagreement,5,0,3,1.6930579315577177e-05,2.4873508979011065e-05,exact,0.15625,1.0
+cse2018_corrected_random,loao_GoldenEye,ood_auroc_diff_disagreement,5,0,4,2.4374644919045173e-05,3.1311514516562506e-05,exact,0.09375,1.0
+cse2018_corrected_random,loao_GoldenEye,top500_diff_disagreement,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_GoldenEye,top1000_diff_disagreement,5,2,3,1.1921889033753441,2.369545349779213,normal approx. (zeros present),0.05440471502027284,1.0
+cse2018_corrected_random,loao_Hulk,miss_auroc_diff_mutual_info,5,0,3,-4.796113244864842e-06,1.2339617376076785e-05,exact,0.6875,1.0
+cse2018_corrected_random,loao_Hulk,ood_auroc_diff_mutual_info,5,0,5,0.00019930153505378633,0.00016840951701384187,exact,0.03125,1.0
+cse2018_corrected_random,loao_Hulk,top500_diff_mutual_info,5,4,1,0.2,0.447213595499958,normal approx. (zeros present),0.15865525393145707,1.0
+cse2018_corrected_random,loao_Hulk,top1000_diff_mutual_info,5,4,1,0.2,0.447213595499958,normal approx. (zeros present),0.15865525393145707,1.0
+cse2018_corrected_random,loao_Hulk,miss_auroc_diff_variance,5,0,3,-4.123317968574014e-06,1.0756561919012733e-05,exact,0.6875,1.0
+cse2018_corrected_random,loao_Hulk,ood_auroc_diff_variance,5,0,5,0.00017200902774732184,0.00014503182705352706,exact,0.03125,1.0
+cse2018_corrected_random,loao_Hulk,top500_diff_variance,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_Hulk,top1000_diff_variance,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_Hulk,miss_auroc_diff_disagreement,5,0,0,-2.0752286929859308e-05,2.8705536945148334e-05,exact,1.0,1.0
+cse2018_corrected_random,loao_Hulk,ood_auroc_diff_disagreement,5,0,4,2.023333184155707e-05,2.5996062599909712e-05,exact,0.0625,1.0
+cse2018_corrected_random,loao_Hulk,top500_diff_disagreement,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_Hulk,top1000_diff_disagreement,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,loao_SlowRate,miss_auroc_diff_mutual_info,5,0,2,8.648700022129141e-06,6.185097309461434e-05,exact,0.5,1.0
+cse2018_corrected_random,loao_SlowRate,ood_auroc_diff_mutual_info,5,0,4,-3.7863218255829166e-06,0.00010351008323910303,exact,0.3125,1.0
+cse2018_corrected_random,loao_SlowRate,top500_diff_mutual_info,5,1,2,-42.2,98.93533241466368,normal approx. (zeros present),0.5730383503564667,1.0
+cse2018_corrected_random,loao_SlowRate,top1000_diff_mutual_info,5,1,2,-41.8,99.23053965387874,normal approx. (zeros present),0.6424996726559553,1.0
+cse2018_corrected_random,loao_SlowRate,miss_auroc_diff_variance,5,0,3,1.3184370244778698e-05,6.433842766392505e-05,exact,0.5,1.0
+cse2018_corrected_random,loao_SlowRate,ood_auroc_diff_variance,5,0,4,6.62500197889937e-06,0.00010523369668570743,exact,0.3125,1.0
+cse2018_corrected_random,loao_SlowRate,top500_diff_variance,5,1,2,-48.0,114.15997547301768,normal approx. (zeros present),0.5,1.0
+cse2018_corrected_random,loao_SlowRate,top1000_diff_variance,5,1,2,-47.6,114.42158887203061,normal approx. (zeros present),0.5,1.0
+cse2018_corrected_random,loao_SlowRate,miss_auroc_diff_disagreement,5,0,3,-0.004418915832025383,0.009940189387162198,exact,0.6875,1.0
+cse2018_corrected_random,loao_SlowRate,ood_auroc_diff_disagreement,5,0,3,-0.0019725734139010463,0.004475755466842056,exact,0.59375,1.0
+cse2018_corrected_random,loao_SlowRate,top500_diff_disagreement,5,1,2,6.006326713820795,11.730224174296227,normal approx. (zeros present),0.2326044092260709,1.0
+cse2018_corrected_random,loao_SlowRate,top1000_diff_disagreement,5,1,2,2.266357044856181,3.989317709296166,normal approx. (zeros present),0.2326044092260709,1.0
+cse2018_corrected_random,p0,top500_diff_mutual_info,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,p0,top1000_diff_mutual_info,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,p0,top500_diff_variance,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,p0,top1000_diff_variance,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,p0,top500_diff_disagreement,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
+cse2018_corrected_random,p0,top1000_diff_disagreement,5,5,0,0.0,0.0,all differences zero (no test),1.0,1.0
